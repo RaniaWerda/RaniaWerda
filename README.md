@@ -1,4 +1,4 @@
-<img src="images/banniere-cheveux-detaches.svg" alt="Rania Werda, ingénieure pédagogique. L’IA a relu. Qu’a-t-elle manqué ?" width="100%">
+<img src="images/banniere.svg" alt="Rania Werda, ingénieure pédagogique. L’IA a relu. Qu’a-t-elle manqué ?" width="100%">
 
 Bonjour, je suis Rania, ingénieure pédagogique, vingt ans en formation. Je conçois des modules avec l’IA, et je cherche surtout ce qu’elle laisse passer.
 
