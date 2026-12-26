@@ -6,7 +6,7 @@ Bonjour, je suis Rania, ingénieure pédagogique, vingt ans en formation. Je con
 
 Petit Pois est un skill gratuit pour Claude. Il cache des défauts dans une copie de votre module, la fait relire par des agents qui ne sont pas prévenus, puis montre ce qu’ils ont manqué. Ensuite seulement, il relit le vrai module.
 
-**[Essayer Petit Pois](https://github.com/RaniaDesigning/petit-pois/blob/main/README.fr.md)** · [Raconter une erreur découverte trop tard](https://github.com/RaniaDesigning/petit-pois/issues/new/choose) (aucun code à écrire)
+**[Essayer Petit Pois](https://github.com/RaniaWerda/petit-pois/blob/main/README.fr.md)** · [Raconter une erreur découverte trop tard](https://github.com/RaniaWerda/petit-pois/issues/new/choose) (aucun code à écrire)
 
 ### En ce moment
 
@@ -19,4 +19,4 @@ Vous concevez des formations, vous enseignez, ou vous testez des outils d’IA ?
 
 ---
 
-**In English.** I’m Rania, an instructional designer with twenty years in training. I build learning modules with AI, and I look for what it misses. [Petit Pois](https://github.com/RaniaDesigning/petit-pois) is a free Claude skill: it hides flaws in a copy of your module, has it reviewed by agents who are not told, and shows you what they missed before reviewing the real one. Seen a mistake slip through? [Tell me about it](https://github.com/RaniaDesigning/petit-pois/issues/new/choose).
+**In English.** I’m Rania, an instructional designer with twenty years in training. I build learning modules with AI, and I look for what it misses. [Petit Pois](https://github.com/RaniaWerda/petit-pois) is a free Claude skill: it hides flaws in a copy of your module, has it reviewed by agents who are not told, and shows you what they missed before reviewing the real one. Seen a mistake slip through? [Tell me about it](https://github.com/RaniaWerda/petit-pois/issues/new/choose).
